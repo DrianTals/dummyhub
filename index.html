@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DummyHub learning project">
+  <title>DummyHub</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <!-- Load shared utilities and state before the pages that use them. -->
+  <script src="./js/utils.js" defer></script>
+  <script src="./js/state.js" defer></script>
+  <script src="./js/api.js" defer></script>
+  <!-- Load page scripts before the router that calls them. -->
+  <script src="./js/views/login.js" defer></script>
+  <script src="./js/views/dashboard.js" defer></script>
+  <script src="./js/views/shop.js" defer></script>
+  <script src="./js/views/product-detail.js" defer></script>
+  <script src="./js/views/cart.js" defer></script>
+  <script src="./js/views/recipes.js" defer></script>
+  <script src="./js/views/recipe-detail.js" defer></script>
+  <script src="./js/views/community.js" defer></script>
+  <script src="./js/views/post-detail.js" defer></script>
+  <script src="./js/views/people.js" defer></script>
+  <script src="./js/views/user-profile.js" defer></script>
+  <script src="./js/views/tasks.js" defer></script>
+  <script src="./js/views/not-found.js" defer></script>
+  <script src="./js/router.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#/">DummyHub</a>
+    <nav aria-label="Main navigation">
+      <a href="#/">Dashboard</a>
+      <a href="#/shop">Shop</a>
+      <a href="#/cart">Cart <span id="cart-count" class="badge">0</span></a>
+      <a href="#/recipes">Recipes</a>
+      <a href="#/community">Community</a>
+      <a href="#/people">People</a>
+      <a href="#/tasks">Tasks</a>
+    </nav>
+    <div id="user-area"><a href="#/login">Login</a></div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer><p>DummyHub · Built for learning</p></footer>
+</body>
+</html>
